@@ -23,14 +23,16 @@ Example:
 Here we try to test the behavior of the function the most tough input parameters.
 
 Example:
-array with extreme sizes;
-array with elements of extreme values;
+
+* array with extreme sizes;
+* array with elements of extreme values;
 
 ## Performance (Non-Functional testing)
 
 In this section the goal is to cover such function features as memory consumption and performance (execution time)
 
 Example:
-time that the function takes to sort array of some specific size;
-memory that is consumed for some input;
-the dependency of time and memory consumption over the input size (It can be compared with theoretical complexity)
+
+* time that the function takes to sort array of some specific size;
+* memory that is consumed for some input;
+* the dependency of time and memory consumption over the input size (It can be compared with theoretical complexity)
